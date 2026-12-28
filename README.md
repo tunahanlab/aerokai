@@ -1,69 +1,101 @@
+<div align="center">
+
 # Aerokai
 
-**Ses uygulamaları için istatistik ve yönetim botu.**
+### Sesli sohbet edecek arkadaşları ve toplulukları bul
 
-### [aerokai.com](https://www.aerokai.com)
+Şu anda hangi sunucuda kaç kişi konuşuyor, canlı gör ve katıl.<br>
+Sunucun varsa Aerokai botuyla sesini ölç, yönet ve listede yüksel.
 
-Aerokai, Discord ve Micup gibi ses uygulamalarındaki sunucular için bir bot, bir yönetim paneli ve herkese açık bir sunucu listesidir. Ses aktivitesini ölçer, davetleri ödüllendirir, yeni üyeleri karşılar ve sunucuyu korur.
+**[aerokai.com](https://www.aerokai.com)** · [Sunucuları keşfet](https://www.aerokai.com/tr/servers) · [Canlı sıralama](https://www.aerokai.com/tr/toplist) · [Botu ekle](https://www.aerokai.com/invite)
 
-Bu depo sitenin tanıtımıdır: ne sunduğunu ve nasıl tasarlandığını anlatır. Kaynak kod burada yer almaz.
+Türkçe · English · Deutsch
 
----
+</div>
 
-## Bağlantılar
+[![Aerokai ana sayfası](gorseller/ana-sayfa.jpg)](https://www.aerokai.com)
 
-| Sayfa | Türkçe | English | Deutsch |
-|---|---|---|---|
-| Ana sayfa | [tr](https://www.aerokai.com/tr) | [en](https://www.aerokai.com/en) | [de](https://www.aerokai.com/de) |
-| Sunucu listesi | [tr](https://www.aerokai.com/tr/servers) | [en](https://www.aerokai.com/en/servers) | [de](https://www.aerokai.com/de/servers) |
-| Canlı ses sıralaması | [tr](https://www.aerokai.com/tr/toplist) | [en](https://www.aerokai.com/en/toplist) | [de](https://www.aerokai.com/de/toplist) |
-| Etkinlik takvimi | [tr](https://www.aerokai.com/tr/events) | [en](https://www.aerokai.com/en/events) | [de](https://www.aerokai.com/de/events) |
-| Giriş | [tr](https://www.aerokai.com/tr/login) | [en](https://www.aerokai.com/en/login) | [de](https://www.aerokai.com/de/login) |
+Aerokai, Discord ve Micup gibi ses uygulamalarındaki toplulukları bir araya getirir. Sohbet arayanlar için canlı bir sunucu listesi, sunucu sahipleri için bir bot ve yönetim panelidir.
 
-[Botu Discord'a ekle](https://www.aerokai.com/invite) · [Destek sunucusu](https://www.aerokai.com/join-support) · [Kullanım koşulları](https://www.aerokai.com/tr/terms-of-service) · [Gizlilik politikası](https://www.aerokai.com/tr/privacy-policy)
+**İçindekiler:** [Sohbet arayanlar için](#sohbet-arayanlar-için) · [Sunucu sahipleri için](#sunucu-sahipleri-için) · [Telefonda](#telefonda) · [Tasarım](#tasarım) · [Sık sorulan sorular](#sık-sorulan-sorular) · [Bağlantılar](#bağlantılar)
+
+> Bu depo sitenin tanıtımıdır, kaynak kod burada yer almaz. Görsellerdeki sunucular ve sayılar örnektir.
 
 ---
 
-## Neler yapar?
+## Sohbet arayanlar için
 
-- **Ses istatistikleri ve sıralamalar:** Ses kanallarındaki aktiviteyi günlük, haftalık, aylık ve yıllık grafiklerle gösterir; en aktif üyeleri ve kanalları sıralar.
-- **Davet ödülleri:** Belirlenen davet sayısına ulaşan üyeye rolü otomatik verir. Roller kalıcı olabilir ya da kademe kademe ilerleyen bir rütbe zinciri kurabilir.
-- **Karşılama ve otomatik roller:** Yeni üyeyi özel bir mesajla karşılar; katılışta, isme, sunucu etiketine veya özel duruma göre rol verir.
-- **Otomatik moderasyon:** Davet bağlantılarını, spam'i ve yasaklı kelimeleri filtreler; baskınlara ve izinsiz botlara karşı korur.
-- **Etkinlikler:** Etkinlik panelden oluşturulur, Discord ile eşitlenir ve herkese açık takvimde görünür.
-- **Sunucu listesi ve değerlendirmeler:** Topluluklar açıklama, dil ve kategoriyle listelenir; üyeler puan verip yorum yazar.
+Üç adımda sohbete katılırsın: **listeye bak, sana uyanı seç, katıl.**
+
+### Şu an nerede konuşuluyor?
+Sıralama, seste en çok üyesi olan sunucuları gösterir. Sayılar sayfa açıkken kendiliğinden değişir, ses çubukları kalabalıkla birlikte hızlanır.
+
+[![Canlı ses sıralaması](gorseller/ses-siralamasi.jpg)](gorseller/ses-siralamasi.jpg)
+
+Dört ölçüt vardır: **seste**, **aktif mikrofon**, **yayında** ve **kamera açık**. Böylece yalnızca kalabalık olanı değil, gerçekten konuşulan sunucuyu bulursun.
+
+### Kendine uyan topluluğu bul
+Sunucu adında arama yapabilir, dil ve kategori seçebilirsin: oyun, sohbet, müzik, eğitim, yazılım ve daha fazlası. Her kartta açıklama, puan, çevrimiçi ve sesteki üye sayısı yer alır. "Katıl" düğmesi seni doğrudan sunucuya götürür.
+
+[![Sunucu listesi](gorseller/sunucular.jpg)](gorseller/sunucular.jpg)
+
+### Girmeden önce tanı
+Sunucu sayfası, topluluğun ne zaman hareketlendiğini gösterir: gün içindeki ses grafiği, en aktif kanallar, kategori dağılımı, geçmiş etkinlikler ve üyelerin yorumları.
+
+[![Sunucu sayfası](gorseller/sunucu-sayfasi.jpg)](gorseller/sunucu-sayfasi.jpg)
+
+### Birlikte bir şey yap
+Oyun geceleri, film akşamları, turnuvalar ve sohbet buluşmaları tek takvimdedir. Ay, hafta ve liste görünümü vardır; saatler kendi saat dilimine göre yazılır.
+
+[![Etkinlik takvimi](gorseller/etkinlikler.jpg)](gorseller/etkinlikler.jpg)
 
 ---
 
-## Sayfa sayfa site
+## Sunucu sahipleri için
 
-### Ana sayfa
-İlk ekran yalnızca girişe ayrılmıştır: logo, tek cümlelik vaat ve iki düğme, pencerenin tam ortasında. Aşağı inildikçe sırasıyla şunlar gelir:
+Botu ekle, panele gir, istediğin özelliği aç. Komut ezberlemek gerekmez.
 
-1. **Canlı ses sıralaması:** Seste en çok üyesi olan 10 sunucu. Sayılar sayfa açıkken kendiliğinden değişir.
-2. **Aerokai neler yapar?** Farklı boylarda altı kart. Ses kartında gerçek sunucuların o anki sayıları çubuk olarak yükselir.
-3. **Nasıl başlanır?** Üç adım.
-4. **Sık sorulan sorular:** Yanıtlar açık gelir, her birinin yanında arayüzden bir çizim bulunur.
+[![Aerokai neler yapar](gorseller/ozellikler.jpg)](gorseller/ozellikler.jpg)
 
-### Sunucu listesi
-Arama, dil ve kategori süzgeçleri ile dört sıralama: son öne çıkan, çevrimiçi, ses, üyeler. Her kartta sunucunun afişi, simgesi, açıklaması, kategorileri, puanı ve canlı sayıları yer alır.
-
-### Sunucu sayfası
-Sunucunun kimliği ve rozetleri, zaman içinde ses aktivitesi, en aktif kanallar, kategori dağılımı, 7 günlük özet, geçmiş etkinlikler ve üye değerlendirmeleri.
-
-### Canlı ses sıralaması
-Dört ölçüte göre sıralama: seste, aktif mikrofon, yayında, kamera açık.
-
-### Etkinlik takvimi
-Ay, hafta ve liste görünümleri. Saatler ziyaretçinin kendi saat diliminde gösterilir.
+| Özellik | Ne yapar? |
+|---|---|
+| **Ses istatistikleri** | Günlük, haftalık, aylık ve yıllık grafikler; en aktif üyeler ve kanallar |
+| **Davet ödülleri** | Belirlediğin davet sayısına ulaşana rol verir; kalıcı roller ya da rütbe zinciri |
+| **Karşılama** | Yeni üyeyi kendi yazdığın mesajla karşılar |
+| **Otomatik roller** | Katılışta, isme, sunucu etiketine veya özel duruma göre rol dağıtır |
+| **Otomatik moderasyon** | Davet bağlantısı, spam ve yasaklı kelime süzgeci |
+| **Koruma** | Baskınlara ve izinsiz botlara karşı savunma |
+| **Geçici odalar** | Üye girince açılan, boşalınca kapanan ses odaları |
+| **Etkinlikler** | Panelden oluşturulur, Discord ile eşitlenir |
+| **Sunucu listesi** | Topluluğunu yeni üyelere gösterir |
 
 ### Yönetim paneli
+Sunucular solda, bölümler yanlarında, ayarlar ortada. Hangi rol neyi görebiliyorsa panel yalnız onu gösterir.
+
+[![Yönetim paneli](gorseller/panel.jpg)](gorseller/panel.jpg)
+
+**Ses analizi:** Sunucunun nabzı tek ekranda. Beş çizgi: seste, mikrofonu açık, kamerası açık, yayında ve AFK.
+
+[![Ses analizi](gorseller/panel-ses-analizi.jpg)](gorseller/panel-ses-analizi.jpg)
+
+**Sıralamalar:** Yazı puanı, ses puanı, davet ve oyun süresine göre en aktif üyeler.
+
+[![Üye sıralaması](gorseller/panel-siralama.jpg)](gorseller/panel-siralama.jpg)
+
 | Bölüm | İçindekiler |
 |---|---|
 | Genel | Genel bakış, ses analizi, sıralamalar, aktivitem |
 | Moderasyon | Kayıtlar, geçmiş, otomatik moderasyon, kayıt ayarları |
 | Sunucu yönetimi | Sunucu listesi, etkinlikler, davet ödülleri, karşılama mesajları, otomatik roller, geçici odalar |
 | Yönetim | Bot ayarları, koruma, yetkiler |
+
+---
+
+## Telefonda
+
+Aynı site, tek elle kullanılacak biçimde. Dokunma alanları büyür, sekmeler iki satıra iner, takvim günleri noktalara dönüşür.
+
+[![Telefon görünümü](gorseller/telefon.jpg)](gorseller/telefon.jpg)
 
 ---
 
@@ -81,6 +113,8 @@ Sayfaların arkasında üst üste binen ipek katmanlar yavaşça akar.
 - Zorlanan cihazda çözünürlüğünü kendiliğinden düşürür. Ekran kartı desteği yoksa yerini aynı renklerde sabit bir geçişe bırakır.
 
 ### Renkler
+
+[![Renkler, rozetler ve yazı](gorseller/tasarim-dili.jpg)](gorseller/tasarim-dili.jpg)
 
 | Rol | Değer |
 |---|---|
@@ -142,6 +176,11 @@ Dördü de aynı mühür biçimindedir; onları renk ve içteki işaret ayırır
 
 ## Sık sorulan sorular
 
+[![Sık sorulan sorular](gorseller/sorular.jpg)](gorseller/sorular.jpg)
+
+**Aerokai ile nasıl sohbet arkadaşı bulurum?**
+Canlı sıralamadan ya da sunucu listesinden ilgi alanına uyan bir topluluk seç, "Katıl"a bas ve ses kanalına gir. Aerokai kişileri eşleştirmez; seni konuşulan topluluklara götürür.
+
 **Aerokai ücretsiz mi?**
 Evet. Botu eklemek, paneli kullanmak ve sunucuyu listelemek ücretsizdir.
 
@@ -156,6 +195,20 @@ Evet. Kullanıcı ayarlarında hakkında tutulan kayıtların özeti görünür;
 
 **Hangi diller var?**
 Türkçe, İngilizce ve Almanca. Bot da bu üç dilde yanıt verir.
+
+---
+
+## Bağlantılar
+
+| Sayfa | Türkçe | English | Deutsch |
+|---|---|---|---|
+| Ana sayfa | [tr](https://www.aerokai.com/tr) | [en](https://www.aerokai.com/en) | [de](https://www.aerokai.com/de) |
+| Sunucu listesi | [tr](https://www.aerokai.com/tr/servers) | [en](https://www.aerokai.com/en/servers) | [de](https://www.aerokai.com/de/servers) |
+| Canlı ses sıralaması | [tr](https://www.aerokai.com/tr/toplist) | [en](https://www.aerokai.com/en/toplist) | [de](https://www.aerokai.com/de/toplist) |
+| Etkinlik takvimi | [tr](https://www.aerokai.com/tr/events) | [en](https://www.aerokai.com/en/events) | [de](https://www.aerokai.com/de/events) |
+| Giriş | [tr](https://www.aerokai.com/tr/login) | [en](https://www.aerokai.com/en/login) | [de](https://www.aerokai.com/de/login) |
+
+[Botu Discord'a ekle](https://www.aerokai.com/invite) · [Destek sunucusu](https://www.aerokai.com/join-support) · [Kullanım koşulları](https://www.aerokai.com/tr/terms-of-service) · [Gizlilik politikası](https://www.aerokai.com/tr/privacy-policy)
 
 ---
 
