@@ -2,14 +2,10 @@
 
 <div align="center">
 
-# Aerokai
-
 ### Sesli sohbet edecek arkadaşları ve toplulukları bul
 
 Şu anda hangi sunucuda kaç kişi konuşuyor, canlı gör ve katıl.<br>
 Sunucun varsa Aerokai botuyla sesini ölç, yönet ve listede yüksel.
-
-<a href="https://www.aerokai.com"><img src="https://img.shields.io/badge/site-aerokai.com-00b3b3?style=flat-square" alt="Site: aerokai.com"></a> <img src="https://img.shields.io/badge/platform-Discord_ve_Micup-22252b?style=flat-square" alt="Platform: Discord ve Micup"> <img src="https://img.shields.io/badge/diller-TR_EN_DE-22252b?style=flat-square" alt="Diller: Türkçe, İngilizce, Almanca"> <img src="https://img.shields.io/badge/fiyat-ücretsiz-22252b?style=flat-square" alt="Ücretsiz">
 
 **[Siteye git](https://www.aerokai.com)** · [Sunucuları keşfet](https://www.aerokai.com/tr/servers) · [Canlı sıralama](https://www.aerokai.com/tr/toplist) · [Botu ekle](https://www.aerokai.com/invite)
 
