@@ -7,13 +7,16 @@
 Şu anda hangi sunucuda kaç kişi konuşuyor, canlı gör ve katıl.<br>
 Sunucun varsa Aerokai botuyla sesini ölç, yönet ve listede yüksel.
 
-**[Siteye git](https://www.aerokai.com)** · [Sunucuları keşfet](https://www.aerokai.com/tr/servers) · [Canlı sıralama](https://www.aerokai.com/tr/toplist) · [Botu ekle](https://www.aerokai.com/invite)
-
 </div>
 
-Aerokai, Discord ve Micup gibi ses uygulamalarındaki toplulukları bir araya getirir. Sohbet arayanlar için canlı bir sunucu listesi, sunucu sahipleri için bir bot ve yönetim panelidir.
+<p align="center">
+  <a href="https://www.aerokai.com"><img src="gorseller/dugme/siteye-git.svg" height="38" alt="Siteye git"></a>&nbsp;
+  <a href="https://www.aerokai.com/tr/servers"><img src="gorseller/dugme/sunuculari-kesfet.svg" height="38" alt="Sunucuları keşfet"></a>&nbsp;
+  <a href="https://www.aerokai.com/tr/toplist"><img src="gorseller/dugme/canli-siralama.svg" height="38" alt="Canlı sıralama"></a>&nbsp;
+  <a href="https://www.aerokai.com/invite"><img src="gorseller/dugme/botu-ekle.svg" height="38" alt="Botu ekle"></a>
+</p>
 
-**İçindekiler:** [Sohbet arayanlar için](#sohbet-arayanlar-için) · [Sunucu sahipleri için](#sunucu-sahipleri-için) · [Telefonda](#telefonda) · [Tasarım](#tasarım) · [Sık sorulan sorular](#sık-sorulan-sorular) · [Bağlantılar](#bağlantılar)
+Aerokai, Discord ve Micup gibi ses uygulamalarındaki toplulukları bir araya getirir. Sohbet arayanlar için canlı bir sunucu listesi, sunucu sahipleri için bir bot ve yönetim panelidir.
 
 > Bu depo sitenin tanıtımıdır, kaynak kod burada yer almaz. Görsellerdeki sunucular ve sayılar örnektir.
 
