@@ -1,3 +1,5 @@
+[![Aerokai: sesli sohbet edecek arkadaşları ve toplulukları bul](gorseller/kapak.jpg)](https://www.aerokai.com)
+
 <div align="center">
 
 # Aerokai
@@ -7,19 +9,19 @@
 Şu anda hangi sunucuda kaç kişi konuşuyor, canlı gör ve katıl.<br>
 Sunucun varsa Aerokai botuyla sesini ölç, yönet ve listede yüksel.
 
-**[aerokai.com](https://www.aerokai.com)** · [Sunucuları keşfet](https://www.aerokai.com/tr/servers) · [Canlı sıralama](https://www.aerokai.com/tr/toplist) · [Botu ekle](https://www.aerokai.com/invite)
+<a href="https://www.aerokai.com"><img src="https://img.shields.io/badge/site-aerokai.com-00b3b3?style=flat-square" alt="Site: aerokai.com"></a> <img src="https://img.shields.io/badge/platform-Discord_ve_Micup-22252b?style=flat-square" alt="Platform: Discord ve Micup"> <img src="https://img.shields.io/badge/diller-TR_EN_DE-22252b?style=flat-square" alt="Diller: Türkçe, İngilizce, Almanca"> <img src="https://img.shields.io/badge/fiyat-ücretsiz-22252b?style=flat-square" alt="Ücretsiz">
 
-Türkçe · English · Deutsch
+**[Siteye git](https://www.aerokai.com)** · [Sunucuları keşfet](https://www.aerokai.com/tr/servers) · [Canlı sıralama](https://www.aerokai.com/tr/toplist) · [Botu ekle](https://www.aerokai.com/invite)
 
 </div>
-
-[![Aerokai ana sayfası](gorseller/ana-sayfa.jpg)](https://www.aerokai.com)
 
 Aerokai, Discord ve Micup gibi ses uygulamalarındaki toplulukları bir araya getirir. Sohbet arayanlar için canlı bir sunucu listesi, sunucu sahipleri için bir bot ve yönetim panelidir.
 
 **İçindekiler:** [Sohbet arayanlar için](#sohbet-arayanlar-için) · [Sunucu sahipleri için](#sunucu-sahipleri-için) · [Telefonda](#telefonda) · [Tasarım](#tasarım) · [Sık sorulan sorular](#sık-sorulan-sorular) · [Bağlantılar](#bağlantılar)
 
 > Bu depo sitenin tanıtımıdır, kaynak kod burada yer almaz. Görsellerdeki sunucular ve sayılar örnektir.
+
+[![Aerokai ana sayfası](gorseller/ana-sayfa.jpg)](https://www.aerokai.com)
 
 ---
 
