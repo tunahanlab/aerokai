@@ -58,17 +58,10 @@ Botu ekle, panele gir, istediğin özelliği aç. Komut ezberlemek gerekmez.
 
 [![Aerokai neler yapar](gorseller/ozellikler.jpg)](gorseller/ozellikler.jpg)
 
-| Özellik | Ne yapar? |
-|---|---|
-| **Ses istatistikleri** | Günlük, haftalık, aylık ve yıllık grafikler; en aktif üyeler ve kanallar |
-| **Davet ödülleri** | Belirlediğin davet sayısına ulaşana rol verir; kalıcı roller ya da rütbe zinciri |
-| **Karşılama** | Yeni üyeyi kendi yazdığın mesajla karşılar |
-| **Otomatik roller** | Katılışta, isme, sunucu etiketine veya özel duruma göre rol dağıtır |
-| **Otomatik moderasyon** | Davet bağlantısı, spam ve yasaklı kelime süzgeci |
-| **Koruma** | Baskınlara ve izinsiz botlara karşı savunma |
-| **Geçici odalar** | Üye girince açılan, boşalınca kapanan ses odaları |
-| **Etkinlikler** | Panelden oluşturulur, Discord ile eşitlenir |
-| **Sunucu listesi** | Topluluğunu yeni üyelere gösterir |
+<picture>
+  <source media="(max-width: 600px)" srcset="gorseller/kart/ozellikler-telefon.webp">
+  <img src="gorseller/kart/ozellikler.webp" width="100%" alt="Ses istatistikleri, davet ödülleri, karşılama, otomatik roller, otomatik moderasyon, koruma, geçici odalar, etkinlikler ve sunucu listesi">
+</picture>
 
 ### Yönetim paneli
 Sunucular solda, bölümler yanlarında, ayarlar ortada. Hangi rol neyi görebiliyorsa panel yalnız onu gösterir.
@@ -83,12 +76,10 @@ Sunucular solda, bölümler yanlarında, ayarlar ortada. Hangi rol neyi görebil
 
 [![Üye sıralaması](gorseller/panel-siralama.jpg)](gorseller/panel-siralama.jpg)
 
-| Bölüm | İçindekiler |
-|---|---|
-| Genel | Genel bakış, ses analizi, sıralamalar, aktivitem |
-| Moderasyon | Kayıtlar, geçmiş, otomatik moderasyon, kayıt ayarları |
-| Sunucu yönetimi | Sunucu listesi, etkinlikler, davet ödülleri, karşılama mesajları, otomatik roller, geçici odalar |
-| Yönetim | Bot ayarları, koruma, yetkiler |
+<picture>
+  <source media="(max-width: 600px)" srcset="gorseller/kart/panel-telefon.webp">
+  <img src="gorseller/kart/panel.webp" width="100%" alt="Panelin bölümleri: Genel, Moderasyon, Sunucu yönetimi, Yönetim">
+</picture>
 
 ---
 
@@ -117,17 +108,7 @@ Sayfaların arkasında üst üste binen ipek katmanlar yavaşça akar.
 
 [![Renkler, rozetler ve yazı](gorseller/tasarim-dili.jpg)](gorseller/tasarim-dili.jpg)
 
-| Rol | Değer |
-|---|---|
-| Zemin | `#0B0C0F` |
-| Ana renk, turkuaz | `#00D1D1` |
-| Canlı ve çevrimiçi, yeşil | `#00D26A` |
-| Öne çıkarma, macenta | `#D10069` |
-| Puan ve kamera, altın | `#FCD53F` |
-| Yayın, turuncu | `#FF9A3C` |
-| Başlık yazısı | `#F5F5F7` |
-| Gövde yazısı | `#E3E3E8` |
-| İkincil yazı | `#AEAEB5` |
+Yazılarda başlık `#F5F5F7`, gövde `#E3E3E8`, ikincil metin `#AEAEB5` kullanılır.
 
 İpek katmanlar aynı renklerin ışık olarak bir ton daha parlak hâllerini kullanır: `#00E075` → `#00CCF2` → `#5740FF` → `#FA1A8F`.
 
@@ -135,12 +116,10 @@ Renk her yerde aynı anlama gelir. Ses turkuaz, mikrofon yeşil, kamera altın, 
 
 ### Cam
 
-| Katman | Nasıl |
-|---|---|
-| Kart | %6,5 beyaz, bulanıklık yok |
-| Menü, pencere, açılır liste | Koyu cam, 28 piksel bulanıklık, %180 doygunluk |
-| Kenar | %10 beyaz ince çizgi ve üstte ince bir ışık |
-| Köşe | Kartlarda 24 piksel; düğme ve sekmelerde tam yuvarlak |
+<picture>
+  <source media="(max-width: 600px)" srcset="gorseller/kart/cam-telefon.webp">
+  <img src="gorseller/kart/cam.webp" width="100%" alt="Kart: %6,5 beyaz. Menü, pencere ve liste: koyu cam, 28 piksel bulanıklık, %180 doygunluk. Kenar: %10 beyaz ince çizgi. Köşe: kartlarda 24 piksel, düğmelerde tam yuvarlak.">
+</picture>
 
 Sistemde "saydamlığı azalt" açıksa bütün katmanlar opaklaşır.
 
@@ -158,12 +137,10 @@ Hareket süs için değil, bir şey anlatmak içindir.
 
 ### Rozetler
 
-| Rozet | Renk | Anlamı |
-|---|---|---|
-| Onaylı | Mavi | Aerokai ekibinin onayladığı sunucu |
-| VIP | Altın | VIP sunucu |
-| Aktif | Yeşil | Şu anda seste en az 10 kişi var |
-| Yeni | Mor | Aerokai'ye son 30 günde katıldı |
+<picture>
+  <source media="(max-width: 600px)" srcset="gorseller/kart/rozetler-telefon.webp">
+  <img src="gorseller/kart/rozetler.webp" width="100%" alt="Onaylı: Aerokai ekibinin onayladığı sunucu. VIP: VIP sunucu. Aktif: şu anda seste en az 10 kişi var. Yeni: son 30 günde katıldı.">
+</picture>
 
 Dördü de aynı mühür biçimindedir; onları renk ve içteki işaret ayırır.
 
@@ -201,15 +178,25 @@ Türkçe, İngilizce ve Almanca. Bot da bu üç dilde yanıt verir.
 
 ## Bağlantılar
 
-| Sayfa | Türkçe | English | Deutsch |
-|---|---|---|---|
-| Ana sayfa | [tr](https://www.aerokai.com/tr) | [en](https://www.aerokai.com/en) | [de](https://www.aerokai.com/de) |
-| Sunucu listesi | [tr](https://www.aerokai.com/tr/servers) | [en](https://www.aerokai.com/en/servers) | [de](https://www.aerokai.com/de/servers) |
-| Canlı ses sıralaması | [tr](https://www.aerokai.com/tr/toplist) | [en](https://www.aerokai.com/en/toplist) | [de](https://www.aerokai.com/de/toplist) |
-| Etkinlik takvimi | [tr](https://www.aerokai.com/tr/events) | [en](https://www.aerokai.com/en/events) | [de](https://www.aerokai.com/de/events) |
-| Giriş | [tr](https://www.aerokai.com/tr/login) | [en](https://www.aerokai.com/en/login) | [de](https://www.aerokai.com/de/login) |
+<p align="center">
+  <a href="https://www.aerokai.com/tr"><img src="gorseller/dugme/turkce.svg" height="38" alt="Türkçe"></a>&nbsp;
+  <a href="https://www.aerokai.com/en"><img src="gorseller/dugme/english.svg" height="38" alt="English"></a>&nbsp;
+  <a href="https://www.aerokai.com/de"><img src="gorseller/dugme/deutsch.svg" height="38" alt="Deutsch"></a>
+</p>
 
-[Botu Discord'a ekle](https://www.aerokai.com/invite) · [Destek sunucusu](https://www.aerokai.com/join-support) · [Kullanım koşulları](https://www.aerokai.com/tr/terms-of-service) · [Gizlilik politikası](https://www.aerokai.com/tr/privacy-policy)
+<p align="center">
+  <a href="https://www.aerokai.com/tr/servers"><img src="gorseller/dugme/sunucu-listesi.svg" height="38" alt="Sunucu listesi"></a>&nbsp;
+  <a href="https://www.aerokai.com/tr/toplist"><img src="gorseller/dugme/ses-siralamasi.svg" height="38" alt="Ses sıralaması"></a>&nbsp;
+  <a href="https://www.aerokai.com/tr/events"><img src="gorseller/dugme/etkinlik-takvimi.svg" height="38" alt="Etkinlik takvimi"></a>&nbsp;
+  <a href="https://www.aerokai.com/tr/login"><img src="gorseller/dugme/giris-yap.svg" height="38" alt="Giriş yap"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.aerokai.com/invite"><img src="gorseller/dugme/botu-ekle.svg" height="38" alt="Botu ekle"></a>&nbsp;
+  <a href="https://www.aerokai.com/join-support"><img src="gorseller/dugme/destek-sunucusu.svg" height="38" alt="Destek sunucusu"></a>&nbsp;
+  <a href="https://www.aerokai.com/tr/terms-of-service"><img src="gorseller/dugme/kullanim-kosullari.svg" height="38" alt="Kullanım koşulları"></a>&nbsp;
+  <a href="https://www.aerokai.com/tr/privacy-policy"><img src="gorseller/dugme/gizlilik.svg" height="38" alt="Gizlilik"></a>
+</p>
 
 ---
 
