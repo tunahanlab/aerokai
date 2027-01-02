@@ -18,8 +18,6 @@ Sunucun varsa Aerokai botuyla sesini ölç, yönet ve listede yüksel.
 
 Aerokai, Discord ve Micup gibi ses uygulamalarındaki toplulukları bir araya getirir. Sohbet arayanlar için canlı bir sunucu listesi, sunucu sahipleri için bir bot ve yönetim panelidir.
 
-> Bu depo sitenin tanıtımıdır, kaynak kod burada yer almaz. Görsellerdeki sunucular ve sayılar örnektir.
-
 [![Aerokai ana sayfası](gorseller/ana-sayfa.jpg)](https://www.aerokai.com)
 
 ---
